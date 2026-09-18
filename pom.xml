@@ -69,13 +69,13 @@
         <sentinel.version>2023.0.3.3</sentinel.version>
 
         <!-- Infrastructure -->
-        <minio.version>8.5.17</minio.version>
+        <minio.version>8.6.0</minio.version>
         <mysql.version>9.4.0</mysql.version>
         <sqlite.version>3.50.3.0</sqlite.version>
 
         <!-- Utils -->
         <jjwt.version>0.12.6</jjwt.version>
-        <bcprov.version>1.81</bcprov.version>
+        <bcprov.version>1.85</bcprov.version>
         <fastjson2.version>2.0.58</fastjson2.version>
         <snakeyaml.version>2.4</snakeyaml.version>
 
